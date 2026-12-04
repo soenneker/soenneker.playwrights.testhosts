@@ -43,7 +43,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.0" />
+        <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Soenneker.TestHosts.Unit" Version="11.0.269" />
         <PackageReference Include="Soenneker.Utils.Test" Version="11.0.350" />
         <PackageReference Include="Soenneker.Playwrights.TestEnvironment" Version="11.0.399" />
