@@ -46,7 +46,7 @@
         <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Soenneker.TestHosts.Unit" Version="11.0.282" />
         <PackageReference Include="Soenneker.Utils.Test" Version="11.0.351" />
-        <PackageReference Include="Soenneker.Playwrights.TestEnvironment" Version="11.0.409" />
+        <PackageReference Include="Soenneker.Playwrights.TestEnvironment" Version="11.0.411" />
         <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
     </ItemGroup>
     <ItemGroup>
