@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <TargetFramework>net11.0</TargetFramework>
+        <Features>$(Features);runtime-async=on</Features>
         <IsAotCompatible>true</IsAotCompatible>
         <Nullable>enable</Nullable>
         <Platforms>AnyCPU</Platforms>
@@ -44,7 +45,7 @@
 
     <ItemGroup>
         <PackageReference Include="Serilog.Extensions.Hosting" Version="11.0.1" />
-        <PackageReference Include="Soenneker.TestHosts.Unit" Version="11.0.291" />
+        <PackageReference Include="Soenneker.TestHosts.Unit" Version="11.0.293" />
         <PackageReference Include="Soenneker.Utils.Test" Version="11.0.352" />
         <PackageReference Include="Soenneker.Playwrights.TestEnvironment" Version="11.0.424" />
         <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
