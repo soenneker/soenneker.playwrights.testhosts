@@ -138,15 +138,9 @@ public class PlaywrightTestHost : UnitTestHost
         if (!string.Equals(Path.GetFileName(solutionFileName), solutionFileName, StringComparison.Ordinal))
             throw new InvalidOperationException("SolutionFileName must be a file name, not a path.");
 
-        string[] startingPoints =
-        [
-            AppContext.BaseDirectory,
-            Directory.GetCurrentDirectory()
-        ];
-
-        foreach (string startingPoint in startingPoints)
+        for (int i = 0; i < 2; i++)
         {
-            DirectoryInfo? current = new(startingPoint);
+            DirectoryInfo? current = new(i == 0 ? AppContext.BaseDirectory : Directory.GetCurrentDirectory());
 
             while (current is not null)
             {
